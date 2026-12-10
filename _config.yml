@@ -4,6 +4,7 @@ url: "https://ernestkimm.github.io"
 markdown: kramdown
 permalink: pretty
 chapters:
+  - { number: 00, title: "일러두기", url: "/chapters/00/" }
   - { number: 01, title: "들어가는 말", url: "/chapters/01/" }
   - { number: 02, title: "플랜트 용어의 이해", url: "/chapters/02/" }
   - { number: 03, title: "플랜트 토목 용어", url: "/chapters/03/" }
