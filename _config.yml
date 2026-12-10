@@ -1,0 +1,28 @@
+title: 플랜트토목
+baseurl: "/plantcivil"
+url: "https://ernestkimm.github.io"
+markdown: kramdown
+permalink: pretty
+chapters:
+  - { number: 01, title: "들어가는 말", url: "/chapters/01/" }
+  - { number: 02, title: "플랜트 용어의 이해", url: "/chapters/02/" }
+  - { number: 03, title: "플랜트 토목 용어", url: "/chapters/03/" }
+  - { number: 04, title: "플랜트 도면의 이해", url: "/chapters/04/" }
+  - { number: 05, title: "건설 재료", url: "/chapters/05/" }
+  - { number: 06, title: "부지 조사 및 입지 선정", url: "/chapters/06/" }
+  - { number: 07, title: "플랜트 배치의 이해", url: "/chapters/07/" }
+  - { number: 08, title: "플랜트 설계 자료의 흐름", url: "/chapters/08/" }
+  - { number: 09, title: "플랜트 도로 및 우배수 설계", url: "/chapters/09/" }
+  - { number: 10, title: "플랜트 하중의 이해", url: "/chapters/10/" }
+  - { number: 11, title: "하중조합과 안전율", url: "/chapters/11/" }
+  - { number: 12, title: "주요 구조물 설계", url: "/chapters/12/" }
+  - { number: 13, title: "발전구조물 설계", url: "/chapters/13/" }
+  - { number: 14, title: "지반 및 말뚝 설계", url: "/chapters/14/" }
+  - { number: 15, title: "플랜트 부지 보안 설계", url: "/chapters/15/" }
+  - { number: 16, title: "프로젝트 관리", url: "/chapters/16/" }
+  - { number: 17, title: "4차 산업과 플랜트엔지니어링", url: "/chapters/17/" }
+  - { number: 18, title: "접안설비 (Marine/Jetty Structure)", url: "/chapters/18/" }
+  - { number: 19, title: "LNG 부두 설계", url: "/chapters/19/" }
+  - { number: 20, title: "컨테이너 부두 설계", url: "/chapters/20/" }
+  - { number: 21, title: "변화하는 설계기법", url: "/chapters/21/" }
+  - { number: 22, title: "맺는 말", url: "/chapters/22/" }
